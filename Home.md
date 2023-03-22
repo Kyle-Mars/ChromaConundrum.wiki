@@ -21,10 +21,10 @@ In _Chroma Conundrum_, you play as **Chameleon v0.5**, a robot with a prototype 
 Navigate through a series of puzzle chambers designed to test Chameleon’s environmental camouflage abilities. Using your ability to take on the color of parts of your environment, find a way to unseal the exit door in each level to progress to the next as you attempt to escape.
 ## 3 - Game Features
 * Navigate **multi-room puzzle stages** in a top down environment built around multiple types of possible interactions.
-* Standing in red, blue, or yellow pools fills your **Color Meter**. Once all 3 bars of the meter are full, you'll change color; standing in black pools drains color. 
+* Standing in red, blue, or yellow pools fills your **Color Meter**. Once all 3 squares of the meter are full, you'll change color; standing in black pools drains color. 
 * Upon changing color, you'll gain 1-3 **Color Tiers** depending on the amount of bars of that color in the Color Meter.
 * **Color blending** occurs when you fill the Color Meter with more than 1 color. Blending colors allows you to use different tiers of different colors together.
-* Objects such as doors, switches, buttons and gates can require a **set amount of Color Tiers** of a specific color to interact with.
-* Doors and switches are **single use** and consume your Color Meter upon interaction, while buttons and gates are **always active** and don't consume your Color Meter.
+* Objects such as switches, buttons and gates can require a **set amount of Color Tiers** of a specific color to interact with.
+* Buttons are **single use** and consume your Color Meter upon interaction, while switches can be **toggled** and gates are **always active**.
 
 
